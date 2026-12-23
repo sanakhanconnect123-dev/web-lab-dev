@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sana Khan &mdash; Personal Profile</title>
+  <meta name="description" content="Personal profile webpage of Sana Khan, B.Tech Computer Science student at Rungta International Skills University, Bhilai.">
+  <style>
+    :root {
+      --canvas: #faf6f3;
+      --paper: #ffffff;
+      --ink: #2b1d24;
+      --muted: #66545c;
+      --plum: #6b2d4a;
+      --terracotta: #b25042;
+      --soft-plum: #f3e8ed;
+      --rule: #e6dad4;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--canvas);
+      color: var(--ink);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.7;
+    }
+
+    h1, h2 {
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    a {
+      color: var(--plum);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--terracotta);
+      text-decoration: underline;
+    }
+
+    .wrapper {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    header {
+      background-color: var(--paper);
+      border-bottom: 1px solid var(--rule);
+      padding: 2.25rem 0 0;
+    }
+
+    .hero-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 2rem;
+      padding-bottom: 1.75rem;
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 0.45rem;
+    }
+
+    h1 {
+      margin: 0 0 0.35rem;
+      font-size: clamp(2rem, 4vw, 2.7rem);
+      line-height: 1.15;
+    }
+
+    .tagline {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    figure.portrait {
+      margin: 0;
+    }
+
+    figure.portrait img {
+      display: block;
+      width: 150px;
+      height: 150px;
+      border-radius: 18px;
+      object-fit: cover;
+      border: 3px solid var(--soft-plum);
+      box-shadow: 0 10px 24px rgba(107, 45, 74, 0.14);
+    }
+
+    figure.portrait figcaption {
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 0.4rem;
+    }
+
+    nav {
+      border-top: 1px solid var(--rule);
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0.85rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.5rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    nav a:hover {
+      color: var(--plum);
+      text-decoration: none;
+    }
+
+    main {
+      padding: 2.25rem 0 3rem;
+    }
+
+    section {
+      background-color: var(--paper);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--plum);
+      border-radius: 0 12px 12px 0;
+      padding: 1.55rem 1.8rem;
+      margin-bottom: 1.4rem;
+    }
+
+    section h2 {
+      margin: 0 0 0.85rem;
+      font-size: 1.4rem;
+      color: var(--plum);
+    }
+
+    p {
+      margin: 0 0 0.85rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+
+    caption {
+      caption-side: top;
+      text-align: left;
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-bottom: 0.55rem;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--rule);
+      padding: 0.7rem 0.9rem;
+      text-align: left;
+    }
+
+    thead th {
+      background-color: var(--soft-plum);
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #fcf9f7;
+    }
+
+    .interests-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .interests-grid li {
+      background-color: var(--canvas);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 0.7rem 0.9rem;
+      font-size: 0.93rem;
+    }
+
+    .resource-list {
+      margin: 0.65rem 0 0;
+      padding-left: 1.2rem;
+    }
+
+    .resource-list li {
+      margin-bottom: 0.45rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--rule);
+      background-color: var(--paper);
+      padding: 1.25rem 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    footer p {
+      margin: 0.2rem 0;
+    }
+
+    @media (max-width: 640px) {
+      .hero-row {
+        grid-template-columns: 1fr;
+        text-align: left;
+      }
+
+      section {
+        padding: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrapper">
+      <div class="hero-row">
+        <div>
+          <span class="kicker">School of Computer Science &amp; Engineering</span>
+          <h1>Sana Khan</h1>
+          <p class="tagline">
+            Undergraduate CSE Student &middot; Front-End Enthusiast &amp; Creative Coder at
+            Rungta International Skills University, Bhilai.
+          </p>
+        </div>
+
+        <figure class="portrait">
+          <img
+            src="images/profile-sana.svg"
+            alt="Illustrated profile portrait of Sana Khan, Computer Science student"
+            width="150"
+            height="150"
+          >
+          <figcaption>Sana Khan</figcaption>
+        </figure>
+      </div>
+
+      <nav aria-label="Section navigation">
+        <ul>
+          <li><a href="#introduction">Introduction</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#interests">Interests</a></li>
+          <li><a href="#connect">Links &amp; Email</a></li>
+          <li><a href="index.html">Lab Home</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrapper">
+      <section id="introduction" aria-labelledby="intro-title">
+        <h2 id="intro-title">Introduction</h2>
+        <p>
+          Hi there! I am <strong>Sana Khan</strong>, pursuing my Bachelor of Technology in
+          Computer Science and Engineering at Rungta International Skills University, Bhilai.
+          I love combining clean semantic markup with thoughtful visual design to create
+          fast, readable web experiences that work smoothly on every screen.
+        </p>
+        <p>
+          This page fulfills <em>Practical 1 &mdash; Unit 1: HTML Fundamentals</em>
+          (<code>RU-100-01-00002-V2 | Set C</code>), showcasing proper HTML5 structure,
+          semantic sections, accessible imagery, structured qualification tables, and
+          external/email anchor links.
+        </p>
+      </section>
+
+      <section id="education" aria-labelledby="edu-title">
+        <h2 id="edu-title">Educational Qualifications</h2>
+        <div class="table-scroll">
+          <table>
+            <caption>Summary of Academic Background</caption>
+            <thead>
+              <tr>
+                <th scope="col">Degree / Exam</th>
+                <th scope="col">Institution / Board</th>
+                <th scope="col">Specialization</th>
+                <th scope="col">Session</th>
+                <th scope="col">Result / Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>B.Tech in CSE</td>
+                <td>Rungta International Skills University, Bhilai</td>
+                <td>Computer Science &amp; Engineering</td>
+                <td>2025 &ndash; 2029</td>
+                <td>In Progress</td>
+              </tr>
+              <tr>
+                <td>Senior Secondary (XII)</td>
+                <td>CBSE / State Board</td>
+                <td>Physics, Chemistry, Mathematics &amp; CS</td>
+                <td>2024 &ndash; 2025</td>
+                <td>Passed</td>
+              </tr>
+              <tr>
+                <td>Secondary (X)</td>
+                <td>CBSE / State Board</td>
+                <td>Core Academics</td>
+                <td>2022 &ndash; 2023</td>
+                <td>Passed</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="interests" aria-labelledby="int-title">
+        <h2 id="int-title">Areas of Interest</h2>
+        <ul class="interests-grid">
+          <li><strong>Interface Engineering:</strong> Crafting expressive layouts with HTML5 and CSS Grid.</li>
+          <li><strong>Accessible Web Design:</strong> Building keyboard-friendly, high-contrast pages.</li>
+          <li><strong>Data Visualization:</strong> Turning datasets into clear, interactive stories.</li>
+          <li><strong>Technical Writing:</strong> Documenting code snippets and beginner guides.</li>
+          <li><strong>Photography &amp; Color:</strong> Exploring composition, lighting, and palettes.</li>
+          <li><strong>Campus Hackathons:</strong> Collaborating with peers on weekend software builds.</li>
+        </ul>
+      </section>
+
+      <section id="connect" aria-labelledby="links-title">
+        <h2 id="links-title">Useful Websites &amp; Contact</h2>
+        <p>Here are a few websites I visit regularly along with my GitHub and email:</p>
+        <ul class="resource-list">
+          <li>
+            GitHub Profile:
+            <a href="https://github.com/sanakhanconnect123-dev" target="_blank" rel="noopener noreferrer">
+              https://github.com/sanakhanconnect123-dev
+            </a>
+          </li>
+          <li>
+            freeCodeCamp Learning Platform:
+            <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
+              freecodecamp.org
+            </a>
+          </li>
+          <li>
+            CSS-Tricks Guides &amp; Almanac:
+            <a href="https://css-tricks.com/" target="_blank" rel="noopener noreferrer">
+              css-tricks.com
+            </a>
+          </li>
+          <li>
+            Direct Email:
+            <!-- Replace with your real email address before final submission -->
+            <a href="mailto:sanakhanconnect123@example.com?subject=Contact%20from%20Profile%20Page">
+              sanakhanconnect123@example.com
+            </a>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrapper">
+      <p>&copy; 2026 Sana Khan &middot; Practical 1: Personal Profile Webpage</p>
+      <p>Web Development Laboratory &middot; RU-100-01-00002-V2 (Set C)</p>
+    </div>
+  </footer>
+</body>
+</html>

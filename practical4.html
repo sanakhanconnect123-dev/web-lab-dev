@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marks &amp; Grade Evaluator | Practical 4</title>
+  <meta name="description" content="Interactive Student Marks Calculator by Sana Khan featuring validation, grade conditionals, addEventListener(), and live DOM updates.">
+  <link rel="stylesheet" href="css/marks.css">
+</head>
+<body>
+  <header class="page-head">
+    <div class="container head-flex">
+      <div>
+        <span class="kicker">Practical 4 &middot; JavaScript Fundamentals</span>
+        <h1>Student Marks &amp; Grade Evaluator</h1>
+      </div>
+      <a class="home-link" href="index.html">&larr; Lab Home</a>
+    </div>
+  </header>
+
+  <main class="container workspace">
+    <section class="panel" aria-labelledby="input-heading">
+      <h2 id="input-heading">Marks Entry</h2>
+      <p class="subtext">Provide the student name and numeric marks (0&ndash;100) for all five subjects.</p>
+
+      <form id="evaluator-form" novalidate>
+        <div class="input-group">
+          <label for="stu-name">Full Name</label>
+          <input type="text" id="stu-name" placeholder="e.g., Sana Khan" autocomplete="name">
+          <small class="field-error" id="error-name" aria-live="polite"></small>
+        </div>
+
+        <div class="mark-rows">
+          <div class="input-group">
+            <label for="m-se">Software Engineering</label>
+            <input type="number" id="m-se" min="0" max="100" step="1" placeholder="0 &ndash; 100">
+            <small class="field-error" id="error-se" aria-live="polite"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="m-os">Operating Systems</label>
+            <input type="number" id="m-os" min="0" max="100" step="1" placeholder="0 &ndash; 100">
+            <small class="field-error" id="error-os" aria-live="polite"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="m-py">Python Programming</label>
+            <input type="number" id="m-py" min="0" max="100" step="1" placeholder="0 &ndash; 100">
+            <small class="field-error" id="error-py" aria-live="polite"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="m-wt">Web Technologies</label>
+            <input type="number" id="m-wt" min="0" max="100" step="1" placeholder="0 &ndash; 100">
+            <small class="field-error" id="error-wt" aria-live="polite"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="m-co">Computer Organization</label>
+            <input type="number" id="m-co" min="0" max="100" step="1" placeholder="0 &ndash; 100">
+            <small class="field-error" id="error-co" aria-live="polite"></small>
+          </div>
+        </div>
+
+        <div id="validation-banner" class="alert-box" role="alert" hidden></div>
+
+        <div class="btn-row">
+          <button type="button" id="btn-calc" class="btn btn-plum">Calculate</button>
+          <button type="button" id="btn-demo" class="btn btn-soft">Try Demo Data</button>
+          <button type="button" id="btn-clear" class="btn btn-plain">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="report-heading" aria-live="polite">
+      <h2 id="report-heading">Generated Report Card</h2>
+
+      <div id="placeholder-box" class="placeholder-box">
+        Fill in the student name and marks, then press <strong>Calculate</strong> to view the total,
+        percentage, assigned grade, and subject summary.
+      </div>
+
+      <div id="report-output" hidden>
+        <div class="report-top">
+          <div>
+            <span class="caption">Student</span>
+            <strong id="rep-name">&mdash;</strong>
+          </div>
+          <span id="rep-badge" class="badge">&mdash;</span>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat">
+            <span class="caption">Total</span>
+            <strong id="rep-total">0 / 500</strong>
+          </div>
+          <div class="stat">
+            <span class="caption">Percentage</span>
+            <strong id="rep-pct">0.00%</strong>
+          </div>
+          <div class="stat">
+            <span class="caption">Grade</span>
+            <strong id="rep-grade" class="accent-txt">&mdash;</strong>
+          </div>
+        </div>
+
+        <div class="bar-block">
+          <div class="bar-meta">
+            <span>Score Progress</span>
+            <span id="rep-note">&mdash;</span>
+          </div>
+          <div class="bar-track">
+            <div id="rep-bar" class="bar-fill" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <table class="mini-table">
+          <thead>
+            <tr>
+              <th scope="col">Subject</th>
+              <th scope="col">Marks</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody id="rep-rows"></tbody>
+        </table>
+      </div>
+
+      <details class="scale-box">
+        <summary>Grade Thresholds</summary>
+        <ul>
+          <li><strong>A+</strong>: 90% and above (Distinction)</li>
+          <li><strong>A</strong>: 80% &ndash; 89.99% (First Class &ndash; Exemplary)</li>
+          <li><strong>B+</strong>: 70% &ndash; 79.99% (First Class)</li>
+          <li><strong>B</strong>: 60% &ndash; 69.99% (Above Average)</li>
+          <li><strong>C</strong>: 50% &ndash; 59.99% (Satisfactory)</li>
+          <li><strong>D</strong>: 40% &ndash; 49.99% (Pass)</li>
+          <li><strong>F</strong>: Below 40% overall or in any subject</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Built by Sana Khan (<a href="https://github.com/sanakhanconnect123-dev" target="_blank" rel="noopener noreferrer">sanakhanconnect123-dev</a>) &middot; Practical 4 (RU-100-01-00002-V2 | Set C)</p>
+  </footer>
+
+  <script src="js/marks.js"></script>
+</body>
+</html>

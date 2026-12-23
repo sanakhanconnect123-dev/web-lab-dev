@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CrestWave 2026 | Annual Innovation &amp; Culture Fest</title>
+  <meta name="description" content="Event guide for CrestWave 2026, the annual innovation, design, and cultural conclave at Rungta International Skills University, Bhilai.">
+  <style>
+    :root {
+      --bg: #f8f5f2;
+      --surface: #ffffff;
+      --ink: #271a23;
+      --muted: #64555e;
+      --accent: #6b2d4a;
+      --coral: #b25042;
+      --gold: #c98a3a;
+      --tint: #f4eaee;
+      --border: #e5d8d2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+    }
+
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    header {
+      background: linear-gradient(125deg, #2d1424 0%, #6b2d4a 58%, #b25042 100%);
+      color: #ffffff;
+      padding: 3rem 0 2.25rem;
+    }
+
+    .pill {
+      display: inline-block;
+      background-color: rgba(255, 255, 255, 0.16);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.8rem;
+    }
+
+    header h1 {
+      margin: 0 0 0.6rem;
+      font-size: clamp(2.1rem, 4.5vw, 3.1rem);
+      line-height: 1.12;
+    }
+
+    header p {
+      margin: 0;
+      max-width: 660px;
+      font-size: 1.06rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 25;
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0.9rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.5rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.93rem;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 0.2rem;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      color: var(--accent);
+      border-bottom-color: var(--coral);
+    }
+
+    main {
+      padding: 2rem 0 3.25rem;
+    }
+
+    section {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.85rem;
+      margin-bottom: 1.7rem;
+      scroll-margin-top: 4.25rem;
+    }
+
+    section h2 {
+      margin: 0 0 0.55rem;
+      font-size: 1.55rem;
+      color: var(--accent);
+    }
+
+    .lead {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.9rem;
+      margin-top: 1.25rem;
+    }
+
+    .metric {
+      background-color: var(--tint);
+      border-radius: 10px;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 1.35rem;
+      color: var(--accent);
+      font-family: Georgia, serif;
+    }
+
+    .metric span {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 1.15rem;
+    }
+
+    figure {
+      margin: 0;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background-color: #fcf9f7;
+    }
+
+    figure img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      display: block;
+      object-fit: cover;
+    }
+
+    figcaption {
+      padding: 0.8rem 0.95rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    figcaption strong {
+      color: var(--ink);
+    }
+
+    .audio-panel {
+      background-color: var(--tint);
+      border: 1px solid #e1cfd7;
+      border-radius: 12px;
+      padding: 1.3rem 1.45rem;
+    }
+
+    .audio-panel h3 {
+      margin: 0 0 0.3rem;
+      font-size: 1.12rem;
+    }
+
+    .audio-panel p {
+      margin: 0 0 0.9rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    audio {
+      width: 100%;
+      display: block;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+
+    caption {
+      caption-side: top;
+      text-align: left;
+      color: var(--muted);
+      font-size: 0.86rem;
+      margin-bottom: 0.6rem;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--border);
+      padding: 0.78rem 0.9rem;
+      text-align: left;
+    }
+
+    thead th {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #fcf9f7;
+    }
+
+    tfoot td {
+      background-color: var(--tint);
+      font-size: 0.87rem;
+      color: var(--muted);
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 0.16rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background-color: #faeae5;
+      color: var(--coral);
+    }
+
+    aside {
+      margin-top: 1.25rem;
+      padding: 0.95rem 1.2rem;
+      background-color: #fdf6ec;
+      border-left: 4px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+      font-size: 0.93rem;
+    }
+
+    footer {
+      background-color: #271a23;
+      color: rgba(255, 255, 255, 0.82);
+      padding: 1.65rem 0;
+      text-align: center;
+      font-size: 0.89rem;
+    }
+
+    footer a {
+      color: #f3b8a2;
+    }
+
+    footer p {
+      margin: 0.25rem 0;
+    }
+
+    @media (max-width: 640px) {
+      section {
+        padding: 1.25rem;
+      }
+
+      nav ul {
+        gap: 0.45rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <div class="container">
+      <span class="pill">Annual Campus Conclave &middot; April 10&ndash;11, 2026</span>
+      <h1>CrestWave 2026</h1>
+      <p>
+        Where engineering meets visual design and live performance. Join students from
+        Rungta International Skills University, Bhilai for two days of sprints, summits,
+        and unplugged acoustics.
+      </p>
+    </div>
+  </header>
+
+  <div class="sticky-nav">
+    <div class="container">
+      <nav aria-label="CrestWave sections">
+        <ul>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#anthem">Audio Preview</a></li>
+          <li><a href="#timetable">Schedule</a></li>
+          <li><a href="#venue">Venue &amp; Contact</a></li>
+          <li><a href="index.html">Lab Home</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container">
+    <section id="overview" aria-labelledby="overview-h">
+      <h2 id="overview-h">About CrestWave 2026</h2>
+      <p class="lead">
+        Organized by the student technical and design societies, <strong>CrestWave 2026</strong>
+        celebrates creativity across software engineering, artificial intelligence, product
+        design, and campus music.
+      </p>
+      <p>
+        From <time datetime="2026-04-10">April 10</time> to <time datetime="2026-04-11">April 11, 2026</time>,
+        participants can compete in team challenges, learn from industry guest speakers, and
+        network during the twilight acoustic showcase.
+      </p>
+
+      <div class="metrics">
+        <div class="metric">
+          <strong>2 Days</strong>
+          <span>Workshops, sprints &amp; live stage</span>
+        </div>
+        <div class="metric">
+          <strong>10+ Tracks</strong>
+          <span>Design, AI, web &amp; music</span>
+        </div>
+        <div class="metric">
+          <strong>650+ Guests</strong>
+          <span>Students &amp; faculty mentors</span>
+        </div>
+        <div class="metric">
+          <strong>Free Entry</strong>
+          <span>Valid with university ID</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" aria-labelledby="gallery-h">
+      <h2 id="gallery-h">Event Gallery</h2>
+      <p class="lead">Preview the three flagship arenas featured at CrestWave 2026.</p>
+      <div class="gallery">
+        <figure>
+          <img
+            src="images/fest-design.svg"
+            alt="UI and UX design sprint illustration displaying wireframes, color palettes, and typography swatches"
+            width="640"
+            height="360"
+          >
+          <figcaption>
+            <strong>PixelCraft UI Sprint:</strong> Three-hour challenge to design accessible student web apps.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="images/fest-summit.svg"
+            alt="Neural network visual representing the AI and Data Summit keynote track"
+            width="640"
+            height="360"
+          >
+          <figcaption>
+            <strong>AI &amp; Data Summit:</strong> Lightning talks and interactive demos on modern intelligent tools.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="images/fest-acoustic.svg"
+            alt="Evening acoustic stage illuminated by warm spotlights and string lights"
+            width="640"
+            height="360"
+          >
+          <figcaption>
+            <strong>Twilight Acoustic Evening:</strong> Unplugged melodies and poetry open-mic under the lights.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="anthem" aria-labelledby="anthem-h">
+      <h2 id="anthem-h">CrestWave Stage Audio</h2>
+      <p class="lead">Play the warm ambient chime loop prepared for the CrestWave 2026 opening walk-in.</p>
+      <div class="audio-panel">
+        <h3>CrestWave 2026 &mdash; Prelude Theme (12s Audio Loop)</h3>
+        <p>Played natively using the HTML5 <code>&lt;audio&gt;</code> element with standard browser controls.</p>
+        <audio controls preload="metadata">
+          <source src="media/crestwave-theme.wav" type="audio/wav">
+          Your browser does not support HTML5 audio playback. Download the clip
+          <a href="media/crestwave-theme.wav">here</a>.
+        </audio>
+      </div>
+    </section>
+
+    <section id="timetable" aria-labelledby="timetable-h">
+      <h2 id="timetable-h">Program Schedule</h2>
+      <p class="lead">Session names, dates, timings, and venues across both festival days.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>CrestWave 2026 Official Timetable</caption>
+          <thead>
+            <tr>
+              <th scope="col">Event Name</th>
+              <th scope="col">Track</th>
+              <th scope="col">Date</th>
+              <th scope="col">Timing</th>
+              <th scope="col">Venue</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Opening Ceremony &amp; Welcome Address</td>
+              <td><span class="tag">Keynote</span></td>
+              <td><time datetime="2026-04-10">10 Apr 2026</time></td>
+              <td>10:00 AM &ndash; 11:00 AM</td>
+              <td>Central Auditorium</td>
+            </tr>
+            <tr>
+              <td>PixelCraft UI/UX Design Sprint</td>
+              <td>Design</td>
+              <td><time datetime="2026-04-10">10 Apr 2026</time></td>
+              <td>11:30 AM &ndash; 02:30 PM</td>
+              <td>Studio Lab 3</td>
+            </tr>
+            <tr>
+              <td>Frontend Debug Relay</td>
+              <td>Technical</td>
+              <td><time datetime="2026-04-10">10 Apr 2026</time></td>
+              <td>03:00 PM &ndash; 05:00 PM</td>
+              <td>Computing Block A</td>
+            </tr>
+            <tr>
+              <td>AI &amp; Data Science Summit</td>
+              <td>Summit</td>
+              <td><time datetime="2026-04-11">11 Apr 2026</time></td>
+              <td>10:00 AM &ndash; 12:30 PM</td>
+              <td>Seminar Hall 2</td>
+            </tr>
+            <tr>
+              <td>Project Showcase &amp; Jury Walk</td>
+              <td>Exhibition</td>
+              <td><time datetime="2026-04-11">11 Apr 2026</time></td>
+              <td>01:30 PM &ndash; 04:00 PM</td>
+              <td>Main Atrium</td>
+            </tr>
+            <tr>
+              <td>Twilight Acoustic Evening &amp; Awards</td>
+              <td><span class="tag">Cultural</span></td>
+              <td><time datetime="2026-04-11">11 Apr 2026</time></td>
+              <td>05:30 PM &ndash; 08:00 PM</td>
+              <td>Courtyard Lawn</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="5">Check-in booths open at 09:00 AM daily. Bring your student ID for entry badges.</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <aside>
+        <strong>Good to Know:</strong> Design Sprint participants may use Figma or raw HTML/CSS prototypes.
+        Power outlets and guest Wi-Fi are available inside Studio Lab 3.
+      </aside>
+    </section>
+
+    <section id="venue" aria-labelledby="venue-h">
+      <h2 id="venue-h">Venue &amp; Contact</h2>
+      <article>
+        <p><strong>Location:</strong> Rungta International Skills University, Bhilai, Chhattisgarh</p>
+        <p><strong>Student Lead:</strong> Sana Khan (<a href="https://github.com/sanakhanconnect123-dev" target="_blank" rel="noopener noreferrer">@sanakhanconnect123-dev</a>)</p>
+        <p><strong>Email:</strong> <a href="mailto:sanakhanconnect123@example.com?subject=CrestWave%202026%20Details">sanakhanconnect123@example.com</a></p>
+        <p><a href="#top">Return to top &uarr;</a></p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 CrestWave Organizing Team &middot; Designed by Sana Khan</p>
+      <p>Practical 2: HTML5 Web Page Development &middot; RU-100-01-00002-V2 (Set C)</p>
+    </div>
+  </footer>
+</body>
+</html>

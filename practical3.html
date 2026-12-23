@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier Study Co. | Product Showcase</title>
+  <meta name="description" content="Curated study desk accessories and stationery showcased with external CSS Grid, hover transitions, positioned badges, and mobile media queries.">
+  <link rel="stylesheet" href="css/showcase.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="wordmark" href="#top">Atelier<span>.</span></a>
+      <nav aria-label="Store navigation">
+        <ul class="nav-links">
+          <li><a href="#catalog">Catalog</a></li>
+          <li><a href="#promises">Our Promise</a></li>
+          <li><a href="index.html">Lab Home</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="banner">
+      <div class="container">
+        <span class="badge-eyebrow">Practical 3 &middot; External CSS Layout</span>
+        <h1>Warm, calm essentials for everyday study.</h1>
+        <p>
+          A four-piece studio collection crafted for focused reading, sketching, and coding.
+          Styled with an external stylesheet using CSS Grid, box-model spacing, hover
+          transitions, absolute-positioned sale tags, and responsive media queries.
+        </p>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <div class="catalog-header">
+          <h2>Studio Edit</h2>
+          <p>4 curated products</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-img-wrap">
+              <span class="ribbon ribbon-sale">20% Off</span>
+              <img
+                src="images/prod-lamp.svg"
+                alt="Minimalist plum ceramic and brass study desk lamp casting warm light"
+                width="400"
+                height="300"
+              >
+            </div>
+            <div class="card-content">
+              <span class="meta">Lighting</span>
+              <h3>Solstice Ceramic Desk Lamp</h3>
+              <p>
+                Soft glare-free cone illumination with a weighted stoneware base and
+                brushed brass pivot arm.
+              </p>
+              <div class="card-bottom">
+                <div class="pricing">
+                  <span class="price-now">&#8377;2,399</span>
+                  <span class="price-was">&#8377;2,999</span>
+                </div>
+                <button type="button" class="action-btn">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <span class="ribbon ribbon-pick">Staff Pick</span>
+              <img
+                src="images/prod-notebook.svg"
+                alt="Terracotta linen hardcover dotted notebook with elastic strap"
+                width="400"
+                height="300"
+              >
+            </div>
+            <div class="card-content">
+              <span class="meta">Stationery</span>
+              <h3>Canvas Linen Dot Notebook</h3>
+              <p>
+                Lay-flat stitch binding, 192 ivory 110 gsm pages, ribbon marker, and
+                durable woven cloth cover.
+              </p>
+              <div class="card-bottom">
+                <div class="pricing">
+                  <span class="price-now">&#8377;649</span>
+                </div>
+                <button type="button" class="action-btn">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <span class="ribbon ribbon-new">New</span>
+              <img
+                src="images/prod-mug.svg"
+                alt="Handcrafted speckled ceramic coffee mug with terracotta base"
+                width="400"
+                height="300"
+              >
+            </div>
+            <div class="card-content">
+              <span class="meta">Drinkware</span>
+              <h3>Kiln Stoneware Study Mug</h3>
+              <p>
+                Wheel-thrown 320 ml ceramic mug dipped in matte terracotta glaze that
+                retains warmth through long lectures.
+              </p>
+              <div class="card-bottom">
+                <div class="pricing">
+                  <span class="price-now">&#8377;549</span>
+                  <span class="price-was">&#8377;699</span>
+                </div>
+                <button type="button" class="action-btn">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <span class="ribbon ribbon-sale">Save &#8377;400</span>
+              <img
+                src="images/prod-stand.svg"
+                alt="Solid walnut wooden stand holding a tablet at an ergonomic angle"
+                width="400"
+                height="300"
+              >
+            </div>
+            <div class="card-content">
+              <span class="meta">Desk Setup</span>
+              <h3>Walnut Tilt Tablet Stand</h3>
+              <p>
+                Ergonomic reading angle carved from solid walnut with felt pads to keep
+                tablets and e-readers steady.
+              </p>
+              <div class="card-bottom">
+                <div class="pricing">
+                  <span class="price-now">&#8377;1,499</span>
+                  <span class="price-was">&#8377;1,899</span>
+                </div>
+                <button type="button" class="action-btn">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="promises" class="promise-strip">
+      <div class="container promise-grid">
+        <div class="promise-item">
+          <h3>Thoughtful Packaging</h3>
+          <p>Plastic-free recyclable kraft mailers on every studio order.</p>
+        </div>
+        <div class="promise-item">
+          <h3>Fast Dispatch</h3>
+          <p>Shipped across India within 48 business hours.</p>
+        </div>
+        <div class="promise-item">
+          <h3>Student Savings</h3>
+          <p>Bundle any 2 study essentials and save an extra 10%.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Atelier Study Co. Demo &middot; Crafted by Sana Khan (<a href="https://github.com/sanakhanconnect123-dev" target="_blank" rel="noopener noreferrer">sanakhanconnect123-dev</a>)</p>
+      <p>Practical 3: CSS Product Showcase &middot; RU-100-01-00002-V2 (Set C)</p>
+    </div>
+  </footer>
+</body>
+</html>
